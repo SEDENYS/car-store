@@ -1,0 +1,151 @@
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,700;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap");
+@import url("https://fonts.cdnfonts.com/css/eurostile-extended");
+
+:root {
+  /* Colors */
+  --color-white: #fff;
+  --color-black: #000;
+  --color-page-bg: #f7f7f7;
+  --color-overlay: rgba(0, 0, 0, 0.35);
+  --color-border: #d9d9d9;
+  --color-bg: var(--color-page-bg);
+  --font-family: "Exo 2", system-ui, sans-serif;
+
+  /* Typography */
+  --font-size-hero-title: 56px;
+  --font-size-hero-subtitle: 28px;
+  --font-size-section: 32px;
+  --font-size-nav: 15px;
+  --font-size-small: 14px;
+  --line-height-tight: 1.2;
+  --letter-spacing-hero-title: 0.02em;
+  --letter-spacing-hero-subtitle: 0.04em;
+
+  /* Layout */
+  --page-width: 1440px;
+  --content-width: 1340px;
+  --content-inset-x: 50px;
+  --container-max: 1440px;
+  --radius-hero: 24px;
+  --hero-margin-x: 32px;
+  --hero-margin-top: 20px;
+
+  /* Button tokens - easy to override for Figma design */
+  --button-font-size: 16px;
+  --button-font-weight: 700;
+  --button-letter-spacing: 0.05em;
+  --button-transition: opacity 0.2s;
+  --button-min-width: 200px;
+  --button-height: 56px;
+  --button-radius: 8px;
+  --button-filled-bg: var(--color-white);
+  --button-filled-color: var(--color-black);
+  --button-hover-opacity: 0.9;
+  --button-outline-padding: 8px 18px;
+  --button-outline-font-size: var(--font-size-small);
+  --button-outline-border: 1px solid var(--color-black);
+  --button-outline-radius: 6px;
+
+  /* TopBar / Navbar layout tokens (hero variant) */
+  --hero-header-width: 1340px;
+  --hero-header-inset: 50px;
+  --hero-header-divider: rgba(255, 255, 255, 0.2);
+  --hero-divider-thickness: 1px;
+  --topbar-padding-y: 12px;
+  --topbar-padding-x: 24px;
+  --topbar-gap: 24px;
+  --topbar-social-gap: 20px;
+  --topbar-social-height: 25px;
+  --topbar-font-size: 13px;
+  --topbar-sep-margin: 10px;
+  --navbar-padding-y: 16px;
+  --navbar-padding-x: 24px;
+  --navbar-gap: 40px;
+  --navbar-hero-nav-width: 406px;
+  --navbar-hero-nav-gap: 40px;
+  --navbar-logo-size: 26px;
+  --navbar-link-size: 14px;
+  --navbar-link-letter-spacing: 0.06em;
+  --header-margin-x: 32px;
+  --header-border-color: rgba(0, 0, 0, 0.08);
+  --topbar-callback-bg: #1a1a1a;
+  --topbar-callback-color: #ffffff;
+  --topbar-callback-font-family: "Inter", system-ui, sans-serif;
+  --topbar-callback-font-size: 14px;
+  --topbar-callback-font-weight: 500;
+  --topbar-callback-line-height: 1.3;
+  --topbar-callback-letter-spacing: 0.09em;
+
+  /* Hero section tokens */
+  --hero-width: 1440px;
+  --hero-min-height: 780px;
+  --hero-overlay: rgba(16, 10, 0, 0.4);
+  --hero-bg-gradient: linear-gradient(135deg, #0f0a05 0%, #1a1208 50%, #2d1f0d 100%);
+  --hero-image: url("/images/hero.png");
+  --hero-padding-x: 80px;
+  --hero-content-inset: 80px;
+  --hero-padding-y: 64px;
+  --hero-headlines-offset-top: 0;
+  --hero-headlines-gap: 6px;
+
+  /* Hero headline typography */
+  --hero-title-font-family: "Eurostile Extended", "Eurostile", system-ui, sans-serif;
+  --hero-title-font-size: 49px;
+  --hero-title-font-weight: 700;
+  --hero-title-line-height: 1.3;
+  --hero-title-letter-spacing: 0;
+  --hero-title-color: #ffffff;
+  --hero-subtitle-font-family: "Eurostile Extended", "Eurostile", system-ui, sans-serif;
+  --hero-subtitle-font-size: 39px;
+  --hero-subtitle-font-weight: 400;
+  --hero-subtitle-line-height: 1.3;
+  --hero-subtitle-letter-spacing: 0.01em;
+  --hero-subtitle-color: #ffffff;
+  --hero-cta-bottom-offset: 44px;
+  --hero-cta-bar-height: 64px;
+  --hero-cta-shape-width: 320px;
+  --hero-cta-shape-height: 46px;
+  --hero-cta-shape-radius: 23px;
+  --hero-cta-shape-fill: #f5f4ef;
+  --hero-cta-shape-stroke: rgba(0, 0, 0, 0.15);
+  --hero-cta-font-family: "Eurostile Extended", "Eurostile", system-ui, sans-serif;
+  --hero-cta-font-size: 16px;
+  --hero-cta-font-weight: 600;
+  --hero-cta-line-height: 1.3;
+  --hero-cta-letter-spacing: 0.02em;
+  --hero-cta-bg: #f5f4ef;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  min-height: 100vh;
+  font-family: var(--font-family);
+  background: var(--color-bg);
+  color: var(--color-black);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Page layout: 1440px max, content 1340px at X=50 */
+main {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 0 var(--content-inset-x);
+}

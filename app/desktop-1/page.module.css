@@ -1,0 +1,338 @@
+.section {
+  padding: 48px 0 80px;
+}
+
+.sectionInner {
+  width: var(--content-width);
+  max-width: 100%;
+}
+
+.categoryCards {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+/* Give columns explicit width so cards (width: 100%, aspect-ratio) get layout space */
+.categoryCardsLeft {
+  width: 658px;
+  flex-shrink: 0;
+}
+
+.categoryCardsRight {
+  width: 658px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* CHOOSE YOUR VEHICLE section: 1340×358 */
+.chooseVehicle {
+  width: var(--content-width);
+  max-width: 100%;
+  height: 358px;
+  flex-shrink: 0;
+}
+
+.chooseVehicle__title {
+  font-family: var(--hero-title-font-family, "Eurostile Extended", inherit);
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: 1.3;
+  color: var(--color-black);
+  text-transform: uppercase;
+  margin: 0 0 20px 0;
+}
+
+.chooseVehicle__toggle {
+  display: flex;
+  flex-direction: row;
+}
+
+/* Toggle buttons: 670×65 each, adjacent, no gap */
+.chooseVehicle__btn {
+  width: 670px;
+  height: 65px;
+  flex-shrink: 0;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px 0 0 10px;
+  font-family: var(--hero-title-font-family, "Eurostile Extended", inherit);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  background: transparent;
+  color: var(--color-black);
+}
+
+.chooseVehicle__btn:last-child {
+  border-radius: 0 10px 10px 0;
+  border-left: none;
+}
+
+.chooseVehicle__btn_active {
+  background: #4072c9;
+  border-color: #4072c9;
+  color: var(--color-white);
+}
+
+/* Body type items: Figma layout - 6 in row, 35px gap, 188×100 each */
+.chooseVehicle__bodyTypes {
+  display: flex;
+  flex-direction: row;
+  gap: 35px;
+  margin-top: 62px;
+}
+
+.bodyTypeItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 188px;
+  flex-shrink: 0;
+}
+
+.bodyTypeItem__imageWrap {
+  width: 188px;
+  height: 72px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #e8e8e8;
+}
+
+.bodyTypeItem__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Brand item images: contain to fit logos cleanly in frame */
+.bodyTypeItem_brand .bodyTypeItem__image {
+  object-fit: contain;
+}
+
+.bodyTypeItem__label {
+  font-family: var(--hero-title-font-family, "Eurostile Extended", inherit);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  line-height: 1.3;
+  color: #4072c9;
+}
+
+/* HOT DEALS: 4 columns × 2 rows */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* Image frame below HOT DEALS: 1340×700, corner radius 30 */
+.imageFrame {
+  width: var(--content-width);
+  max-width: 100%;
+  height: 700px;
+  border-radius: 30px;
+  overflow: hidden;
+  background: #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageFrame__image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Image frame with overlay cards: 1340×700, car-card-6 */
+.imageFrameOverlay {
+  position: relative;
+  width: var(--content-width);
+  max-width: 100%;
+  height: 700px;
+  border-radius: 30px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.imageFrameOverlay__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imageFrameOverlay__cards {
+  position: absolute;
+  bottom: 0;
+  left: 25px;
+  right: 25px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: center;
+}
+
+.overlayCard {
+  width: 315px;
+  height: 325px;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(29px);
+  -webkit-backdrop-filter: blur(29px);
+  border-radius: 10px;
+  padding: 20px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.overlayCard__title {
+  font-family: var(--hero-title-font-family, "Eurostile Extended", inherit);
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  line-height: 1.3;
+  color: var(--color-black);
+  text-transform: uppercase;
+  margin: 0 0 10px 0;
+}
+
+.overlayCard__text {
+  font-family: var(--hero-title-font-family, "Eurostile Extended", inherit);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  line-height: 1.3;
+  color: var(--color-black);
+  margin: 0;
+  flex: 1;
+}
+
+/* HOW TO BUY section: 1340×625 */
+.howToBuy {
+  width: var(--content-width);
+  max-width: 100%;
+  height: 625px;
+  flex-shrink: 0;
+}
+
+.howToBuy__title {
+  font-family: var(--hero-title-font-family, "Eurostile Extended", inherit);
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: 1.45;
+  color: var(--color-black);
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0 0 24px 0;
+}
+
+.howToBuy__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.howToBuy__gridRow {
+  display: flex;
+  flex-direction: row;
+  gap: 13px;
+}
+
+.howToBuy__card {
+  background: var(--color-white);
+  border: 1px solid #4e4e4e;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.howToBuy__card[data-size="325-250"] {
+  width: 325px;
+  height: 250px;
+}
+
+.howToBuy__card[data-size="560-250"] {
+  width: 560px;
+  height: 250px;
+}
+
+.howToBuy__card[data-size="428-250"] {
+  width: 428px;
+  height: 250px;
+}
+
+.howToBuy__card[data-size="545-245"] {
+  width: 545px;
+  height: 245px;
+}
+
+.howToBuy__card[data-size="781-245"] {
+  width: 781px;
+  height: 245px;
+}
+
+.howToBuy__num {
+  font-family: var(--hero-title-font-family, "Eurostile Extended", inherit);
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: var(--color-black);
+  margin-bottom: 8px;
+}
+
+.howToBuy__cardTitle {
+  font-family: var(--hero-title-font-family, "Eurostile Extended", inherit);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  line-height: 1.3;
+  color: var(--color-black);
+  text-transform: uppercase;
+  margin: 0 0 12px 0;
+}
+
+.howToBuy__desc {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0.18px;
+  line-height: 1.3;
+  color: var(--color-black);
+  margin: 0;
+  flex: 1;
+}
+
+.howToBuy__btn {
+  margin-top: auto;
+  padding: 12px 24px;
+  font-family: var(--hero-title-font-family, "Eurostile Extended", inherit);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-black);
+  background: var(--color-white);
+  border: 1px solid #4e4e4e;
+  border-radius: 8px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.howToBuy__btn:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,117 @@
+.topBar {
+  border-bottom: var(--hero-divider-thickness) solid var(--header-border-color);
+}
+
+.topBar__inner {
+  max-width: calc(var(--container-max) - 2 * var(--header-margin-x));
+  margin: 0 auto;
+  padding: var(--topbar-padding-y) var(--topbar-padding-x);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--topbar-gap);
+}
+
+.topBar__left {
+  display: flex;
+  align-items: center;
+  gap: var(--topbar-sep-margin);
+  font-size: var(--topbar-font-size);
+  letter-spacing: 0.02em;
+}
+
+.topBar__phone {
+  font-weight: 700;
+  font-size: var(--topbar-font-size);
+  letter-spacing: 0.02em;
+}
+
+.topBar__sep {
+  color: var(--color-border);
+}
+
+.topBar__social {
+  display: flex;
+  align-items: center;
+  gap: var(--topbar-social-gap);
+  font-size: var(--topbar-font-size);
+  letter-spacing: 0.02em;
+}
+
+.topBar__social a {
+  opacity: 0.85;
+  transition: opacity 0.2s;
+}
+
+.topBar__social a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.topBar__callback {
+  min-width: auto;
+  padding: 8px 20px;
+}
+
+/* Hero variant: white text on dark, 1340px width, dark callback button */
+.topBar_hero {
+  border-bottom: var(--hero-divider-thickness) solid var(--hero-header-divider);
+}
+
+.topBar_hero .topBar__inner {
+  max-width: var(--hero-header-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+  padding-right: 0;
+  padding-inline: var(--hero-header-inset);
+  justify-content: flex-start;
+  gap: var(--topbar-gap);
+}
+
+.topBar_hero .topBar__left,
+.topBar_hero .topBar__phone,
+.topBar_hero .topBar__sep,
+.topBar_hero .topBar__currency,
+.topBar_hero .topBar__lang,
+.topBar_hero .topBar__social a {
+  color: var(--color-white);
+}
+
+.topBar_hero .topBar__sep {
+  color: var(--hero-header-divider);
+}
+
+.topBar_hero .topBar__callback {
+  font-family: var(--topbar-callback-font-family);
+  font-size: var(--topbar-callback-font-size);
+  font-weight: var(--topbar-callback-font-weight);
+  line-height: var(--topbar-callback-line-height);
+  letter-spacing: var(--topbar-callback-letter-spacing);
+  color: var(--topbar-callback-color) !important;
+  background: var(--topbar-callback-bg) !important;
+  border: none !important;
+  padding: 8px 18px;
+}
+
+.topBar_hero .topBar__callback:hover {
+  opacity: 0.9;
+}
+
+.topBar_hero .topBar__social {
+  margin-left: auto;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--topbar-social-gap);
+  min-height: var(--topbar-social-height);
+  padding: 0;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+
+.topBar_hero .topBar__social a {
+  white-space: nowrap;
+  line-height: 1;
+}

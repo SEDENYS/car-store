@@ -1,0 +1,52 @@
+.detail {
+  padding: 32px 24px 80px;
+}
+
+.detailInner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.detailBreadcrumb {
+  font-size: var(--font-size-small);
+  margin-bottom: 16px;
+}
+
+.detailBreadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.detailTitle {
+  font-size: clamp(28px, 3vw, var(--font-size-section));
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+
+.detailMeta {
+  font-size: var(--font-size-small);
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.detailImageWrap {
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 32px;
+  background: #e8e8e8;
+}
+
+.detailImagePlaceholder {
+  aspect-ratio: 16/9;
+  background: linear-gradient(145deg, #e0e0e0 0%, #f0f0f0 100%);
+}
+
+.detailContent {
+  max-width: 720px;
+}
+
+.detailPrice {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}

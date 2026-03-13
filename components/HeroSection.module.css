@@ -1,0 +1,128 @@
+.heroSection {
+  max-width: var(--hero-width);
+  margin: var(--hero-margin-top) auto 0;
+  border-radius: var(--radius-hero);
+  overflow: hidden;
+}
+
+.heroSection__bg {
+  position: relative;
+  height: var(--hero-min-height);
+  min-height: var(--hero-min-height);
+  background: var(--hero-bg-gradient);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.heroSection__image {
+  position: absolute;
+  inset: 0;
+  background: var(--hero-image) center/cover no-repeat;
+}
+
+.heroSection__overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--hero-overlay);
+}
+
+.heroSection__header {
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.heroSection__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex: 1;
+  padding: var(--hero-padding-y) var(--hero-padding-x) var(--hero-padding-y);
+  padding-left: var(--hero-content-inset);
+}
+
+.heroSection__headlines {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--hero-headlines-gap);
+  text-align: left;
+  margin-top: var(--hero-headlines-offset-top);
+  max-width: 640px;
+}
+
+.heroSection__title {
+  font-family: var(--hero-title-font-family);
+  font-size: clamp(32px, 4.5vw, var(--hero-title-font-size));
+  font-weight: var(--hero-title-font-weight);
+  line-height: var(--hero-title-line-height);
+  letter-spacing: var(--hero-title-letter-spacing);
+  color: var(--hero-title-color);
+  text-transform: uppercase;
+}
+
+.heroSection__subtitle {
+  font-family: var(--hero-subtitle-font-family);
+  font-size: clamp(24px, 3vw, var(--hero-subtitle-font-size));
+  font-weight: var(--hero-subtitle-font-weight);
+  line-height: var(--hero-subtitle-line-height);
+  letter-spacing: var(--hero-subtitle-letter-spacing);
+  color: var(--hero-subtitle-color);
+  text-transform: uppercase;
+}
+
+/* CTA bar - integrated with hero, shares bottom radius */
+.heroSection__ctaBar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: var(--hero-cta-bar-height);
+  padding: 0 0 18px;
+  background: var(--hero-cta-bg);
+  border-radius: 0 0 var(--radius-hero) var(--radius-hero);
+}
+
+/* SVG-based CTA shape - centered, overlapping hero bottom edge */
+.heroSection__cta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--hero-cta-shape-width);
+  min-height: var(--hero-cta-shape-height);
+  margin-top: calc(-1 * var(--hero-cta-shape-height) / 2);
+  text-decoration: none;
+  color: var(--color-black);
+  transition: opacity 0.2s;
+}
+
+.heroSection__cta:hover {
+  opacity: 0.9;
+}
+
+.heroSection__ctaShape {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.heroSection__ctaShape svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.heroSection__ctaImage {
+  position: relative;
+  z-index: 1;
+  max-width: 70%;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+}
